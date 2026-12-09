@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0 (2026-12-08)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** ruma 0.18. ruma's types are part of the API (`Matrix<T>`,
+  `MatrixResponse`, `MatrixRejection::error_kind`, `MatrixClient`), so a
+  dependent moves to ruma 0.18 with this release. Nothing in the bridge
+  itself changed: the errcodes it answers are the same.
+
 ## 0.2.0 (2026-11-20)
 
 ### Features

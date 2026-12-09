@@ -156,7 +156,7 @@ let batch = client.send_with_timeout(request, Duration::from_secs(60)).await?;
 
 ## ruma version
 
-Built against ruma 0.17. `MatrixRejection::error_kind` returns ruma's
+Built against ruma 0.18. `MatrixRejection::error_kind` returns ruma's
 `ruma::api::error::ErrorKind` (ruma 0.15 merged the client error module
 into `api::error`). Endpoints declared with ruma's `NoAccessToken` scheme
 (login types, profiles, aliases, media downloads...) are served without

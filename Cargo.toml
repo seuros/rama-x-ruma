@@ -2,7 +2,7 @@
 
 [package]
 name = "rama-x-ruma"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 rust-version = "1.99"
 authors = ["Abdelkader <terminale@gmail.com>"]
@@ -42,18 +42,18 @@ unstable-msc4186 = ["ruma/unstable-msc4186"]
 
 [dependencies]
 # ruma parses requests from, and renders responses into, `http` crate types.
-http = { version = "1.3" }
-rama = { version = "0.4.0", features = ["http", "http-hyperium", "net"] }
-ruma = { version = "0.17.2", features = ["api", "client-api-s"] }
-serde = { version = "1.0", features = ["derive"] }
-serde_json = { version = "1.0" }
+http = { version = "1" }
+rama = { version = "0.4", features = ["http", "http-hyperium", "net"] }
+ruma = { version = "0.18", features = ["api", "client-api-s"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1" }
 # client timeouts; rama already runs on tokio
-tokio = { version = "1.42", features = ["time"], optional = true }
+tokio = { version = "1", features = ["time"], optional = true }
 
 [dev-dependencies]
-rama = { version = "0.4.0", features = ["http-full"] }
-ruma = { version = "0.17.2", features = ["federation-api-s"] }
-tokio = { version = "1.42", features = ["full"] }
+rama = { version = "0.4", features = ["http-full"] }
+ruma = { version = "0.18", features = ["federation-api-s"] }
+tokio = { version = "1", features = ["full"] }
 
 
 [[test]]
